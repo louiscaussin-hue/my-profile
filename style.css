@@ -1,0 +1,114 @@
+body {
+  background-color: #020C3C;
+  color: rgb(255,255,255);
+  font-family:"Libre Baskerville", serif;;
+  font-size: 16px; 
+  font-weight:300;
+
+ 
+    
+}
+
+h1, h2, h3,  {
+  font-family: "Libre Baskerville", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal; 
+}
+
+
+h1  {
+  color: rgb(255,255,255);
+  font-size:32px; 
+}
+
+
+h2  {
+  color: rgb(255,255,255);
+  font-size:32px; 
+} 
+
+a {
+  font-family: "Libre Baskerville", serif;
+  text-decoration: none;
+  color: white;
+}
+
+a: hover {
+  color: white;
+}
+
+.container {
+  margin: 40px auto; 
+  width: 700px;
+  margin-bottom: 60px;
+}
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
+
+.card-white {
+  background-color: #020C3C;
+  padding: 40px;
+  box-shadow: 0px 10px 30px;
+  border-radius: 10px;
+  margin: 20px 0 px;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.img-circle {
+  border-radius: 50%; 
+  margin: 40px auto; 
+  width: 200px;
+}
+
+.btn-blue {
+  background-color: #0286DE ;
+  color: rgb(0,0,28);
+  padding: 15px 20px;
+  border-radius: 4px;
+}
+
+.btn-blue:hover  {
+  background-color: white;
+  color: rgb(0,0,28)
+}
+  
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  display: inline;
+  justify-content: center; 
+} 
+
+.list-inline li {
+  display: inline;
+  padding: 10px;
+} 
+
+.list-inline i {
+  font-size: 50px;
+  color: #0286DE;
+} 
+
+.list-inline i:hover {
+  color: white;
+} 
+
+#introduction p {
+  margin: 40px;
+} 
